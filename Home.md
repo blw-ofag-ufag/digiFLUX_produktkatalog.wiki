@@ -2,61 +2,53 @@
 
 Welcome to the **digiFLUX Product Catalog Wiki**.
 
-This wiki serves as the central functional and technical overview of the product catalog interfaces.  
-It complements the OpenAPI specification with clearer explanations, structure, conventions, and orientation for business, development, and project stakeholders.
+This wiki is intended to document and structure the interfaces defined in the OpenAPI specification of the **digiFLUX Product Catalog API**.
 
-## Purpose of this Wiki
+## Purpose
 
-This wiki is intended to:
+The purpose of this wiki is to provide a structured overview of the API and its interface areas.
 
-- provide an understandable entry point into the product catalog
-- give an overview of the available interface areas
-- document functional and technical relationships
-- describe general conventions and error handling
-- establish a shared knowledge base for project, development, and business alignment
+## API Information
 
-## Contents
+According to the current OpenAPI specification:
 
-This wiki mainly includes:
+- **Title:** digiFLUX Product Catalog API
+- **OpenAPI version:** 3.0.3
+- **API version:** 0.123.5
 
-- a general overview of the product catalog
-- information about authentication
-- an overview of the interface areas
-- descriptions of the product types
-- general API usage conventions
-- notes on error handling
-- a changelog for ongoing development
+## Server
+
+The OpenAPI specification currently defines the following server:
+
+- `https://rf-in.agate.ch/`
 
 ## Interface Areas
 
-The product catalog API currently includes, among others, the following areas:
+The API specification currently contains the following tagged areas:
 
-- General
 - Admin
-- Retail Product
+- DressedSeed
 - Feedstuff
-- Fertiliser Product
-- Manure Recycling Product
-- Plant Protection Product
-- Dressed Seed
+- FertiliserProduct
+- General
+- ManureRecyclingProduct
+- PlantProtectionProduct
+- RetailProduct
 - Substance
 
-## Technical Foundation
+## Authentication
 
-The technical specification of the interfaces is based on an OpenAPI definition.  
-This wiki serves as complementary, human-readable documentation for both functional and technical understanding.
+The OpenAPI specification defines an authentication mechanism based on **OpenID Connect**.
 
-## Recommended Starting Point
+## Scope of this Wiki
 
-For getting started with this wiki, the following pages are recommended:
+This wiki can be used to document:
 
-1. Overview
-2. Authentication
-3. Interface Overview
-4. Product Types
-5. General Conventions
+- the available interface areas
+- the tagged endpoint groups
+- common conventions derived from the API definition
+- additional project-specific information where needed
 
 ## Note
 
-This wiki will be extended and refined continuously.  
-Some content may be updated or completed as part of the ongoing functional and technical development.
+This page is based on the current OpenAPI specification and can be updated when the API definition changes.
